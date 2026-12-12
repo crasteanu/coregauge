@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CoreGauge — System Monitor for macOS</title>
+  <style>
+    :root { color-scheme: dark; --bg: #111215; --card: #191a1e; --border: rgba(255,255,255,0.08); --text: #eceef2; --muted: #8b909a; --accent: #eb6329; --blue: #648fb8; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; padding: 48px 20px; }
+    main { max-width: 720px; margin: 0 auto; }
+    h1 { font-size: 32px; letter-spacing: -0.02em; margin: 0 0 8px; }
+    .sub { color: var(--muted); font-size: 16px; margin-bottom: 32px; }
+    section { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 24px 28px; margin-bottom: 20px; }
+    h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin: 0 0 12px; }
+    h3 { font-size: 16px; margin: 18px 0 6px; }
+    p, li { color: #d5d8df; font-size: 15px; }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer { color: var(--muted); font-size: 13px; text-align: center; margin-top: 32px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>CoreGauge</h1>
+    <p class="sub">Precision hardware telemetry, menu bar monitors, desktop widgets, and LAN dashboard for macOS.</p>
+
+    <section id="support">
+      <h2>Support</h2>
+      <p>Need help with CoreGauge, have a feature request, or want to report a bug? Reach out directly:</p>
+      <p><strong>Email:</strong> <a href="mailto:claudio.rasteanu@gmail.com">claudio.rasteanu@gmail.com</a></p>
+      <p><strong>Requirements:</strong> macOS 14.0 (Sonoma) or newer on Apple Silicon and Intel Macs.</p>
+    </section>
+
+    <section id="privacy">
+      <h2>Privacy Policy</h2>
+      <p><em>Effective Date: December 12, 2026</em></p>
+      <h3>No Data Collection</h3>
+      <p>CoreGauge does not collect, store, transmit, or share any personal data, usage analytics, diagnostics, or telemetry with the developer or any third party.</p>
+      <h3>100% Local Processing</h3>
+      <p>All system monitoring metrics (CPU, memory, disks, storage visualization, network statistics, battery health, GPU utilization, and thermal state) are computed entirely on your Mac.</p>
+      <h3>Optional Network Features</h3>
+      <ul>
+        <li><strong>External IP Lookup:</strong> CoreGauge may query a public IP lookup endpoint solely to display your external IP address and country inside the app. No personal identifiers are transmitted.</li>
+        <li><strong>Local Network Web Dashboard:</strong> Disabled by default. When enabled in Settings, CoreGauge serves live telemetry strictly on your local area network (LAN) with optional passkey and IP allowlist restrictions.</li>
+      </ul>
+      <h3>Contact</h3>
+      <p>For privacy questions, contact <a href="mailto:claudio.rasteanu@gmail.com">claudio.rasteanu@gmail.com</a>.</p>
+    </section>
+
+    <footer>&copy; 2026 Claudiu Rasteanu. All rights reserved.</footer>
+  </main>
+</body>
+</html>
